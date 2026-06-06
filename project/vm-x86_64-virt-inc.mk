@@ -26,5 +26,8 @@ WITH_FAKE_KEYBOX ?= false
 
 USE_SYSTEM_BINDER := true
 
+# TODO(b/514426870): enable Rust CFI for guest VMs
+USER_CFI_ENABLED := no_rust
+
 include project/generic-x86_64-inc.mk
 
