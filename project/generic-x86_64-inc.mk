@@ -23,6 +23,10 @@ WITH_LINKER_GC := 1
 
 TRUSTY_USER_ARCH := x86
 
+# Set the API level to 202604 by default. STORAGE_AIDL_ENABLED (enabled by
+# default below) needs the API level to be set to 202604 or higher.
+TRUSTY_API_LEVEL ?= 202604
+
 # enable LTO in user-tasks modules
 USER_LTO_ENABLED ?= true
 
